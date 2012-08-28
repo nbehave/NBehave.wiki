@@ -1,1 +1,2 @@
-Welcome to the NBehave wiki!
+## Documentation
+https://github.com/nbehave/NBehave/wiki/Documentation
