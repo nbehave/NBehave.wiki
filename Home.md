@@ -1,2 +1,2 @@
 ## Documentation
-https://github.com/nbehave/NBehave/wiki/Documentation
+[Documentation](https://github.com/nbehave/NBehave/wiki/Documentation)
