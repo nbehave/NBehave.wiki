@@ -1,4 +1,3 @@
-## Context
 There are 2 context that you can access in NBehave, FeatureContext and ScenarioContext.
 
 ### FeatureContext
