@@ -1,7 +1,3 @@
-To install the fluent interface support install one of the 4 nuget packages
-
-
-
 ## Using NBehave as syntactic sugar in unit tests
 
 ### Overview
