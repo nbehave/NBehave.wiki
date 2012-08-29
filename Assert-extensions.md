@@ -12,7 +12,7 @@ To use them install one of the four nuget packages
 > `Install-Package nbehave.spec.mstest`
 
 A small example:
-
+```c#
     using NBehave.Spec.NUnit;
     using NUnit.Framework;
 
@@ -30,3 +30,4 @@ A small example:
             }
         }
     }
+```
