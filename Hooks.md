@@ -1,4 +1,3 @@
-## Hooks
 Hooks can be used to additional automation logic on specific events, like before the execution of a feature.
 
 Hooks live in the namespace
