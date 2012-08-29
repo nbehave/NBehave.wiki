@@ -1,3 +1,4 @@
+
 ## Using NBehave as syntactic sugar in unit tests
 
 ### Overview
@@ -32,7 +33,7 @@ You can now start writing tests as you normally would do, although your test met
 ### Style 1: In-line step definitions
 
 In this style, we supply the step implementations as we define the scenario.  The example below uses one-line lambdas, but block lambdas or method delegates can also be used.
-
+```c#
     [TestFixture]
     public class CalculatorSpecWithImplementationInHelperClass : ScenarioDrivenSpecBase 
     { 
@@ -56,13 +57,15 @@ In this style, we supply the step implementations as we define the scenario.  Th
                 .Then("the sum should be  2",                () => calculator.Value().ShouldEqual(2));
         } 
     }
+```
+
 This style of writing BDD tests interleaves the actual scenario with the step implementations.  The step text does help to clarify the intent of the test, but it is not separated very cleanly from the step implementations.
 
 ### Style 2: Reflected method names
 
 This style of test locates step implementations by relying on method naming convention.  The test needs to specify a “helper object” which actually contains the methods.  In this example, we have located the methods in the base class and so use “this” as the helper object, but they could equally be defined on a completely separate object.
- 
 
+```c#
     [TestFixture] 
     public class CalculatorSpecWithImplementationInBaseClass : CalculatorAdditionSpec 
     { 
@@ -113,7 +116,9 @@ This style of test locates step implementations by relying on method naming conv
             _calculator.Value().ShouldEqual(2); 
         } 
     }
- 
+
+```
+
 
 There is a strong separation here between the scenario definition and the step implementations.  This style of test enable reuse of steps – you typically find that you start building up a library of reusable test steps and so new tests can require less effort.
 
@@ -121,7 +126,7 @@ There is a strong separation here between the scenario definition and the step i
 
 This style of test uses methods tagged with NBehave attributes to locate test steps.  These are the same attributes that drive the executable scenarios, and so we get some benefits from them.  The “helper object” which hosts the methods again needs to be passed into NBehave and in this example we reference it by type and let NBehave construct the instance.
 
- 
+```c#
     [TestFixture] 
     public class CalculatorSpecWithImplementationInHelperClass : ScenarioDrivenSpecBase 
     { 
@@ -176,7 +181,7 @@ This style of test uses methods tagged with NBehave attributes to locate test st
             _calculator.Value().ShouldEqual(result); 
         } 
     }
- 
+```
 
 As you can see, this style of test also has a strong separation between the scenario definition and the step implementations and also promotes reuse.  The advantage of this style, is that we can use the powerful text parsing built into NBehave to extract parameter values from the scenario definition.  These parameterised steps are generally easier to reuse.
 
