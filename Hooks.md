@@ -19,3 +19,28 @@ Types of hooks
 <tr><td>BeforeStep</td><td>Runs before a step</td></tr>
 <tr><td>AfterStep </td><td>Runs after a step</td></tr>
 </table>
+
+You can set a hook attributes on methods and delegates. public or private doesn't matter
+```c#
+using NBehave.Narrator.Framework;
+using NBehave.Narrator.Framework.Hooks;
+
+[Hooks]
+public class MyHooks
+{
+    [Hooks.BeforeScenario, Hooks.BeforeStep]
+    private void HookMeUp()
+    {
+        if (ScenarioContext.Current.Tags.Contains("foo"))
+        {
+            //do stuff
+        }
+    }
+
+    [Hooks.BeforeRun]
+    public Action PublicDelegateHook = () => { /* do stuff here */ };
+
+}
+```
+
+**Dont** use in the attributes *BeforeScenario*, *AfterScenario*, *BeforeStep* and *AfterStep* in namespace *NBehave.Narrator.Framework*, they are deprecated.
