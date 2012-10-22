@@ -43,4 +43,4 @@ public class MyHooks
 }
 ```
 
-**Dont** use in the attributes *BeforeScenario*, *AfterScenario*, *BeforeStep* and *AfterStep* in namespace *NBehave.Narrator.Framework*, they are deprecated.
+**Dont** use in the attributes `BeforeScenario`, `AfterScenario`, `BeforeStep` and `AfterStep` in namespace `NBehave.Narrator.Framework`, they are deprecated.
