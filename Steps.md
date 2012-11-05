@@ -76,16 +76,16 @@ public void UserName(string userName)
 ### Arrays / Lists
 
 If you need a parameter to a step that is an array (or list) you can implement the step like.
-```
-[Given(@”a list of numbers $values”)]
+```c#
+[Given("a list of numbers $values")]
 public void Given_array(int[] values) 
 {
    // code 
 }
 ```
 or
-```
-[Given(@”a list of numbers $values”)]
+```c#
+[Given("a list of numbers $values")]
 public void Given_array(List<int> values) 
 {
    // code 
