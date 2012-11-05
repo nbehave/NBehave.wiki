@@ -73,15 +73,23 @@ public void UserName(string userName)
 }
 ```
 
-### Arrays
+### Arrays / Lists
 
 If you need a parameter to a step that is an array you must specify a regular expression that match comma separated values.
 ```
-[Given(@”a list of numbers\s+(?<values>(\d+,?\s*)+)”)]
+[Given(@”a list of numbers $values”)]
 public void Given_array(int[] values) 
 {
    // code 
 }
 ```
-Will match:
+or
+```
+[Given(@”a list of numbers $values”)]
+public void Given_array(List<int> values) 
+{
+   // code 
+}
+```
+Will both match:
 Given a list of numbers 1, 2, 3, 5, 8
