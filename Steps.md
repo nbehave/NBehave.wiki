@@ -75,7 +75,7 @@ public void UserName(string userName)
 
 ### Arrays / Lists
 
-If you need a parameter to a step that is an array you must specify a regular expression that match comma separated values.
+If you need a parameter to a step that is an array (or list) you can implement the step like.
 ```
 [Given(@”a list of numbers $values”)]
 public void Given_array(int[] values) 
@@ -91,5 +91,5 @@ public void Given_array(List<int> values)
    // code 
 }
 ```
-Will both match:
+Both will match:
 Given a list of numbers 1, 2, 3, 5, 8
