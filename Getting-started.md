@@ -1,3 +1,6 @@
+Start your editor and create a new C# project.
+
+After that you should install the nbehave nuget package.
 >Install-Package nbehave
 
 Do you want to run this from the console and/or in your build script?
