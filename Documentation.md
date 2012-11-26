@@ -15,8 +15,7 @@
 ## Gherkin features
 * [Steps](Steps)
 * ["Typed" steps](TypedSteps)
-* [Scenario Outline](Scenario Outline)
-* [Examples](Examples)
+* [Scenario Outline (Examples)](Scenario Outline)
 * [Tables](Tables)
 * [Comments](Comments)
 * [Languages](Languages)
