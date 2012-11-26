@@ -2,15 +2,15 @@ Instead of repeating the same example and only change the values you can use exa
 
 You write an example like this:
 ```gherkin
-    Feature: add, subtract, divide and multiply
+Feature: add, subtract, divide and multiply
 
-    Scenario: Add numbers
-	Given I have entered [num1] into the calculator
-	And I have entered [num2] into the calculator
-	When I add the numbers
-	Then the sum should be [result]
+Scenario: Add numbers
+  Given I have entered [num1] into the calculator
+  And I have entered [num2] into the calculator
+  When I add the numbers
+  Then the sum should be [result]
 	
-    Examples:
+Examples:
     |num1|num2|result|
     |   1|   2|     3|
     |  -1|   2|     1|
