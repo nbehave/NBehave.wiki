@@ -11,8 +11,6 @@
 * [Embedded Runner](Embedded Runner)
 * [Visual Studio plugin](Visual Studio plugin)
 * [Resharper plugin](Resharper plugin)
-* [MsBuild](MsBuild)
-* [NAnt](NAnt)
 
 ## Gherkin features
 * [Steps](Steps)
