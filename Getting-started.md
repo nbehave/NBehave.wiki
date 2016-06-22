@@ -7,7 +7,7 @@ Do you want to run this from the console and/or in your build script?
 If yes, then
 >Install-Package nbehave.runners
 
-Do you have Resharper? Then install the R# plugin mathcing your version of R#
+Do you have Resharper? Then install the R# plugin matching your version of R#
 * 6.0 `Install-Package nbehave.resharper60`
 * 6.1.1 `Install-Package nbehave.resharper611`
 * 7.01 `Install-Package nbehave.resharper701`
