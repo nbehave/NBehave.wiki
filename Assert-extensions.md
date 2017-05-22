@@ -3,13 +3,10 @@ These will work fine alongside with your current test framework.
 
 To use them install one of the four nuget packages
 
-> `Install-Package nbehave.spec.nunit`
-
-> `Install-Package nbehave.spec.mbunit`
-
-> `Install-Package nbehave.spec.xunit`
-
-> `Install-Package nbehave.spec.mstest`
+* `Install-Package nbehave.spec.nunit`
+* `Install-Package nbehave.spec.mbunit`
+* `Install-Package nbehave.spec.xunit`
+* `Install-Package nbehave.spec.mstest`
 
 A small example:
 ```c#
