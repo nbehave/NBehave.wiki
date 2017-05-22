@@ -1,6 +1,7 @@
 Background allows you to add a common context to the scenarios in a single feature. A Background is much like a scenario containing a number of steps. The difference is when it is run. The background is run before each of your scenarios.
 
-Example:
+**Example:**
+
 ```gherkin
 Feature: Support for background sections
 
